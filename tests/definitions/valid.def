@@ -1,0 +1,17 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+    apt-get update
+    apt-get install -y git python3 cmake build-essential
+
+    git --version
+    python3 --version
+    cmake --version
+    gcc --version
+
+%environment
+    export MY_VARIABLE="Hello"
+
+%runscript
+    echo "$MY_VARIABLE"

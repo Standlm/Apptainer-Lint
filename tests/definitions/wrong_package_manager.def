@@ -1,0 +1,7 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+    dnf install -y git
+    apk add python3
+    pacman -S cmake

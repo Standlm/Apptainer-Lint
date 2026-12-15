@@ -1,0 +1,19 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+    apt-get update && apt-get install -y \
+        git \
+        python3 \
+        cmake \
+        build-essential
+
+    DEBIAN_FRONTEND=noninteractive apt-get install -y \
+        python3-pip \
+        curl
+
+    git --version
+    python3 --version
+    cmake --version
+    pip3 --version
+    curl --version

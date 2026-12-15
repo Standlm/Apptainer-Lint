@@ -1,0 +1,14 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+    git --version
+    cmake --version
+    gcc --version
+
+    apt-get update
+    apt-get install -y git cmake build-essential
+
+    git --version
+    cmake --version
+    gcc --version

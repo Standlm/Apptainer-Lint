@@ -1,0 +1,9 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%install
+    apt-get update
+    apt-get install -y git
+
+%runscript
+    echo "Hello"

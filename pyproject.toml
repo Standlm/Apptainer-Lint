@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apptainer_lint"
+version = "0.1.0"
+description = "Syntax and dependency analysis for Apptainer definition files"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Malik Standley" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "build", "twine"]
+
+[project.scripts]
+apptainer-lint = "apptainer_lint.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

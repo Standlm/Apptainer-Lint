@@ -1,0 +1,5 @@
+Bootstrap: fakebootstrap
+From: ubuntu:22.04
+
+%post
+    echo "Hello"

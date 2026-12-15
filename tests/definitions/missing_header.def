@@ -1,0 +1,4 @@
+Bootstrap: docker
+
+%post
+    echo "Hello"

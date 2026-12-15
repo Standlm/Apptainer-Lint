@@ -1,0 +1,6 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+    if [ -f /etc/os-release ]; then
+        echo "Operating system found"

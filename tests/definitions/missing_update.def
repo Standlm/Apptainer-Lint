@@ -1,0 +1,5 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+    apt-get install -y git
