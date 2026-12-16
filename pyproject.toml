@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "apptainer_lint"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "Static syntax and dependency analysis for Apptainer definition files"
 readme = "README.md"
 requires-python = ">=3.10"
