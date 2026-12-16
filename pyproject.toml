@@ -4,14 +4,29 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "apptainer_lint"
-version = "0.1.0"
-description = "Syntax and dependency analysis for Apptainer definition files"
+version = "0.1.0a1"
+description = "Static syntax and dependency analysis for Apptainer definition files"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [
     { name = "Malik Standley" }
 ]
 dependencies = []
+
+keywords = [
+    "apptainer",
+    "singularity",
+    "linter",
+    "containers",
+    "static-analysis"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: System :: Systems Administration"
+]
 
 [project.optional-dependencies]
 dev = ["pytest", "build", "twine"]
