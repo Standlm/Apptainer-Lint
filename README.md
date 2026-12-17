@@ -66,4 +66,10 @@ Warnings do not cause a nonzero exit code.
 - Bootstrap packages are not fully inventoried.
 - DNF and APK resolvers are not implemented.
 - APT resolution uses the base image repositories.
-- Successful linting does not guarantee a successful build.
+- Successful linting does not guarantee a successful build
+
+
+## Updates
+    - 0.2.0 added sqlite caching and multithread downloads to speed up resolver
+    - changed from syntax or resolver based checking to a comibination, ```--syntax-only``` can check for just syntax errors
+    - Checks for apt updates after repository installation in the post section

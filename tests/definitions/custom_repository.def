@@ -1,0 +1,14 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+    apt-get update
+
+    apt-get install -y curl gpg
+
+    echo "deb https://apt.kitware.com/ubuntu/ jammy main" \
+        > /etc/apt/sources.list.d/kitware.list
+
+    apt-get update
+
+    apt-get install -y cmake

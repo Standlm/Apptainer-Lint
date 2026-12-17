@@ -112,13 +112,15 @@ def fetch(
 
 def clear_cache():
 
+    from apptainer_lint.package_db import clear_package_cache
+
     directory = get_cache_directory()
 
     removed = 0
 
+    # Clear downloaded repository metadata.
     for path in directory.iterdir():
 
-        # Only remove files matching our cache keys.
         if (
             path.is_file()
             and len(path.name) == 64
@@ -127,7 +129,12 @@ def clear_cache():
                 for c in path.name
             )
         ):
+
             path.unlink()
+
             removed += 1
+
+    # Clear parsed SQLite package metadata.
+    clear_package_cache()
 
     return removed
